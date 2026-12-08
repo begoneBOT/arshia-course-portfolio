@@ -18,3 +18,8 @@ h3 { font-size: 1.7rem; }
 article p:last-child { margin-bottom: 0; }
 footer { border-top: 1px solid var(--ink); }
 @media (max-width: 620px) { article { grid-template-columns: 1fr; gap: .55rem; } nav { gap: .7rem; } }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1.25rem; }
+figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { margin-top: .45rem; font-family: Georgia, serif; font-style: italic; }
+#photography { padding-bottom: 1rem; }
