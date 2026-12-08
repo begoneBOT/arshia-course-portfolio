@@ -1,0 +1,20 @@
+:root { color-scheme: light; --ink: #232521; --paper: #f7f5ee; --accent: #8a3825; }
+* { box-sizing: border-box; }
+body { margin: 0 auto; padding: 0 6%; max-width: 1120px; background: var(--paper); color: var(--ink); font: 1rem/1.65 "Helvetica Neue", Arial, sans-serif; }
+header, footer, nav { display: flex; align-items: center; gap: 1.2rem; }
+header, footer { justify-content: space-between; padding: 1.25rem 0; }
+header { border-bottom: 1px solid var(--ink); }
+a { color: inherit; text-underline-offset: .25em; }
+a:hover, a:focus-visible { color: var(--accent); }
+.name { font-weight: 700; text-decoration: none; }
+.intro { padding: clamp(3rem, 8vw, 6rem) 0; }
+h1, h2, h3 { font-family: Georgia, serif; font-weight: 400; line-height: 1.08; margin: 0; }
+h1 { font-size: clamp(3.6rem, 10vw, 7.8rem); letter-spacing: -.06em; color: var(--accent); margin: .18em 0; }
+.intro > p:last-child { max-width: 44rem; font-size: 1.2rem; }
+.label { font-size: .85rem; color: var(--accent); font-weight: 650; margin: 0; }
+h2 { font-size: 2.6rem; padding: 1.1rem 0; border-top: 2px solid var(--ink); }
+article { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; padding: 1.6rem 0; border-top: 1px solid #b8b8ab; }
+h3 { font-size: 1.7rem; }
+article p:last-child { margin-bottom: 0; }
+footer { border-top: 1px solid var(--ink); }
+@media (max-width: 620px) { article { grid-template-columns: 1fr; gap: .55rem; } nav { gap: .7rem; } }
